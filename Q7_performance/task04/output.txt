@@ -1,0 +1,16 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task04/task04.c -o build/t04
+$ ./build/t04
+Auxiliary bytes (local variables, independent of n):
+  linear search    : 4 (i)
+  binary (loop)    : 12 (lo, hi, mid)
+  insertion sort   : 12 (i, j, key)
+  selection sort   : 16 (i, j, min, temp)
+
+Recursive binary search, maximum depth (searching an absent key)
+        n  max depth        floor(log2 n)+2
+       10          5                      5
+      100          8                      8
+     1000         11                     11
+    10000         15                     15
+   100000         18                     18
+  1000000         21                     21

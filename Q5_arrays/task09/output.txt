@@ -1,0 +1,14 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task09/task09.c -o build/t09
+$ ./build/t09
+Cell      Computed offset   Pointer offset  Match
+[1][2]                  4                4    yes
+[1][1]                  0                0    yes
+[4][5]                112              112    yes
+[1][1]                  0                0    yes
+[2][1]                 32               32    yes
+[5][5]                144              144    yes
+[4][4]                108              108    yes
+[5][2]                132              132    yes
+[1][8]                 28               28    yes
+[2][8]                 60               60    yes
+10 of 10 match

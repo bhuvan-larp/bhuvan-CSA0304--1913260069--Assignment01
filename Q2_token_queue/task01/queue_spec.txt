@@ -1,0 +1,34 @@
+ADT Queue (FIFO collection of integer tokens, capacity N >= 1)
+
+Create() -> Q
+  Pre : none
+  Post: Q is empty, Size(Q) = 0
+
+Enqueue(Q, x) -> status
+  Pre : Q was created and IsFull(Q) is false
+  Post: x is the last element, Size increases by 1, other order unchanged
+  Error: if Q is full, return Q_FULL and leave Q unchanged
+
+Dequeue(Q) -> status, x
+  Pre : Q was created and IsEmpty(Q) is false
+  Post: x is the oldest element and is removed, Size decreases by 1
+  Error: if Q is empty, return Q_EMPTY and leave Q unchanged
+
+Front(Q) -> status, x
+  Pre : Q was created and IsEmpty(Q) is false
+  Post: x is the oldest element, Q unchanged
+  Error: if Q is empty, return Q_EMPTY
+
+IsEmpty(Q) -> boolean
+  Pre : Q was created
+  Post: true exactly when Size(Q) = 0, Q unchanged
+
+IsFull(Q) -> boolean
+  Pre : Q was created
+  Post: true exactly when Size(Q) = N, Q unchanged
+
+Size(Q) -> integer
+  Pre : Q was created
+  Post: number of elements, 0 <= result <= N, Q unchanged
+
+(Destroy(Q) releases all memory; it is needed in C only.)

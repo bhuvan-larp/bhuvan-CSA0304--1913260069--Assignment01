@@ -1,0 +1,15 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task05/task05.c common/queue_array.c common/queue_list.c -o build/t05a
+$ ./build/t05a
+Implementation: circular array
+A1 IsEmpty(Create()) = true                          PASS
+A2 IsEmpty(Enqueue(q, x)) = false                    PASS
+A3 Front(Enqueue(Create(), x)) = x                   PASS
+A4 Front(Enqueue(q, y)) = Front(q) if q not empty    PASS
+
+$ gcc -std=c99 -Wall -Wextra -O2 -DUSE_LIST -Icommon task05/task05.c common/queue_array.c common/queue_list.c -o build/t05l
+$ ./build/t05l
+Implementation: linked list
+A1 IsEmpty(Create()) = true                          PASS
+A2 IsEmpty(Enqueue(q, x)) = false                    PASS
+A3 Front(Enqueue(Create(), x)) = x                   PASS
+A4 Front(Enqueue(q, y)) = Front(q) if q not empty    PASS

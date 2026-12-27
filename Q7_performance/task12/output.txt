@@ -1,0 +1,11 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task12/task12.c -o build/t12
+$ ./build/t12
+n = 50000 records, Q = 20000 look-ups
+Method                            Sort (ms)   Lookups (ms)    Total (ms)    Found
+(a) linear search each time            0.00         214.08        214.08    10140
+(b) insertion sort + binary          188.60           1.91        190.52    10140
+(c) qsort + binary search              5.16           1.90          7.06    10140
+
+Found counts agree: yes
+Recommendation: (c) qsort + binary search is fastest in this run (7.06 ms).
+Linear search took 30 times as long.

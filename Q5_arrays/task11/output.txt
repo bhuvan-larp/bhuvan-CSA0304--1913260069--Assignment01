@@ -1,0 +1,7 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task11/task11.c -o build/t11
+$ ./build/t11
+4096 x 4096 ints, mean of 5 runs
+Order           Time (ms)
+Row order           29.71
+Column order       141.26
+Column / row = 4.75

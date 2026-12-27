@@ -1,0 +1,7 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task11/task11.c -o build/t11
+$ ./build/t11
+Pushes: 100000, start capacity 4, mean of 10 runs
+Growth       Resize calls  Elements copied   Time copy (ms)   realloc (ms)
+doubling               15           131068            0.076          0.034
++10                 10000        499990000           46.716          0.157
+"Elements copied" is the worst case, where every resize moves the block.

@@ -1,0 +1,13 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task01/task01.c -o build/t01
+$ ./build/t01
+Type     Size                    Min                    Max
+char        1                   -128                    127
+short       2                 -32768                  32767
+int         4            -2147483648             2147483647
+long        8   -9223372036854775808    9223372036854775807
+float       4           1.175494e-38           3.402823e+38
+double      8          2.225074e-308          1.797693e+308
+(float/double Min = smallest positive normalised value)
+
+unsigned char 255 + 1 -> 0
+unsigned int  4294967295 + 1 -> 0

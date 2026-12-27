@@ -1,0 +1,10 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task03/task03.c -o build/t03
+$ ./build/t03
+Element      loc_row off    pointer off  Match
+[-5][ 3]              0              0    yes
+[ 2][ 7]            520            520    yes
+[10][20]           1148           1148    yes
+
+Hand-question check with base 1000, 4-byte elements, A[2][7]:
+row-major    = 1520
+column-major = 1284

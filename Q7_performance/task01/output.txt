@@ -1,0 +1,8 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task01/task01.c -o build/t01
+$ ./build/t01
+Input: 1002 1004 1012 1010 1008 1006 1016 1014 1018 1000
+linear search : index 6, comparisons 7
+binary search : index 6, comparisons 4 (sorted input)
+insertion sort: comparisons 24
+selection sort: comparisons 45
+Sorted: 1000 1002 1004 1006 1008 1010 1012 1014 1016 1018

@@ -1,0 +1,21 @@
+BUILDINGS 8
+Admin Library CSE ECE Mech Hostel Canteen Auditorium
+EDGES 10
+Admin Library
+Admin Auditorium
+Library CSE
+CSE ECE
+ECE Mech
+Mech Hostel
+Hostel Canteen
+Canteen Library
+Auditorium Canteen
+CSE Canteen
+DEPTS 7
+College -1
+Engineering College
+Science College
+CSE Engineering
+ECE Engineering
+Physics Science
+Maths Science

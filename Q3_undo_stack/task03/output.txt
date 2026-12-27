@@ -1,0 +1,21 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task03/main.c common/stack.c -o build/t03
+$ ./build/t03
+After  1000 actions: size=  596 top=160
+After  2000 actions: size= 1289 top=388
+After  3000 actions: size= 1964 top=834
+After  4000 actions: size= 2630 top=118
+After  5000 actions: size= 3322 top=625
+After  6000 actions: size= 3996 top=146
+After  7000 actions: size= 4561 top=358
+After  8000 actions: size= 5209 top=669
+After  9000 actions: size= 5799 top=870
+After 10000 actions: size= 6481 top=647
+Pushes=10000  successful pops=3519  final size=6481
+Check pushes - pops == final size: PASS
+
+bad.c must be rejected by the compiler:
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon -c task03/bad.c -o build/bad.o
+task03/bad.c: In function ‘main’:
+task03/bad.c:7:18: error: invalid use of incomplete typedef ‘Stack’
+    7 |     return (int)s->top;
+      |                  ^~

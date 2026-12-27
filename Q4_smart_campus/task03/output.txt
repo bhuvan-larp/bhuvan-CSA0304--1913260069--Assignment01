@@ -1,0 +1,26 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task03/task03.c -o build/t03
+$ ./build/t03
+Adjacency matrix:
+            Adm Lib CSE ECE Mec Hos Can Aud
+Admin         0   1   0   0   0   0   0   1
+Library       1   0   1   0   0   0   1   0
+CSE           0   1   0   1   0   0   1   0
+ECE           0   0   1   0   1   0   0   0
+Mech          0   0   0   1   0   1   0   0
+Hostel        0   0   0   0   1   0   1   0
+Canteen       0   1   1   0   0   1   0   1
+Auditorium    1   0   0   0   0   0   1   0
+
+Neighbours of CSE: Library ECE Canteen
+
+Parent array:
+Index Dept         Parent
+    0 College          -1
+    1 Engineering       0
+    2 Science           0
+    3 CSE               1
+    4 ECE               1
+    5 Physics           2
+    6 Maths             2
+
+Children of Engineering: CSE ECE

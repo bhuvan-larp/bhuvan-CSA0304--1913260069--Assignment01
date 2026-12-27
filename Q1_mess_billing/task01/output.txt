@@ -1,0 +1,5 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task01/task01.c common/mess.c -o build/t01
+$ ./build/t01
+Line 9 rejected: missing field
+Line 12 rejected: bad meal type
+Records read: 12, lines rejected: 2

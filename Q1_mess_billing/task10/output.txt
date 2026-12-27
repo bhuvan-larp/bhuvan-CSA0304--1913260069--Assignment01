@@ -1,0 +1,33 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task10/task10.c common/mess.c -o build/t10
+$ ./build/t10
+=== Empty file (inputs/t_empty.txt) ===
+Read 0, rejected 0
+No bills: there are no valid records.
+
+=== Missing field (inputs/t_missing.txt) ===
+Line 2 rejected: missing field
+Read 1, rejected 1
+ID     Name                  Total
+101    Arun                  50.00
+Highest bill: Arun (ID 101), Rs 50.00
+
+=== Quantity 0 (inputs/t_qty0.txt) ===
+Read 2, rejected 0
+ID     Name                  Total
+101    Arun                   0.00
+102    Bala                  60.00
+Highest bill: Bala (ID 102), Rs 60.00
+
+=== Negative rate (inputs/t_negrate.txt) ===
+Line 1 rejected: bad rate
+Read 1, rejected 1
+ID     Name                  Total
+102    Bala                  60.00
+Highest bill: Bala (ID 102), Rs 60.00
+
+=== 40-character name (inputs/t_longname.txt) ===
+Line 1 rejected: name too long
+Read 1, rejected 1
+ID     Name                  Total
+102    Bala                  60.00
+Highest bill: Bala (ID 102), Rs 60.00

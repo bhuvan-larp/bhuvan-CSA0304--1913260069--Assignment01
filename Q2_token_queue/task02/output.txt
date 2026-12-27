@@ -1,0 +1,15 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task02/task02.c common/queue_array.c common/queue_list.c -o build/t02
+$ ./build/t02
+Implementation: circular array, capacity 5
+enqueue 1 -> ok
+enqueue 2 -> ok
+enqueue 3 -> ok
+enqueue 4 -> ok
+enqueue 5 -> ok
+enqueue 6 -> FULL
+dequeue -> 1
+dequeue -> 2
+dequeue -> 3
+dequeue -> 4
+dequeue -> 5
+empty: 1

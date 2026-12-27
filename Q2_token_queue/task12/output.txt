@@ -1,0 +1,13 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -DCAPACITY=1000 -Icommon task12/task12.c common/queue_array.c common/queue_list.c -o build/t12a
+$ ./build/t12a
+Circular array, 1000 tokens
+  data array     = 4000
+  indexes        = 12
+  total          = 4012 bytes (sizeof(Queue))
+$ gcc -std=c99 -Wall -Wextra -O2 -DUSE_LIST -DCAPACITY=1000 -Icommon task12/task12.c common/queue_array.c common/queue_list.c -o build/t12l
+$ ./build/t12l
+Linked list, 1000 tokens
+  sizeof(Node)   = 16
+  sizeof(Queue)  = 24 (header)
+  node bytes     = 16000 (counted by walking the list)
+  total          = 16024 bytes (allocator bookkeeping not included)

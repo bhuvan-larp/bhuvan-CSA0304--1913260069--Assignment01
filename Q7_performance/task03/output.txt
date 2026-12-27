@@ -1,0 +1,6 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task03/task03.c -o build/t03
+$ ./build/t03
+Harness demo: insertion sort, n = 1000, each timed for >= 0.1 s
+sorted   first: 1000 1002 1004   time/op:      0.753 us
+reverse  first: 2998 2996 2994   time/op:    166.046 us
+random   first: 1860 1446 1012   time/op:     89.776 us

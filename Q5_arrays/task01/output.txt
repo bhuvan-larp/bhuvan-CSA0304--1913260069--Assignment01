@@ -1,0 +1,11 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task01/task01.c -o build/t01
+$ ./build/t01
+Waiting list                  : 12 7 31 5 19 24
+insert 99 at 2 -> 4 shifts
+after insert                  : 12 7 99 31 5 19 24
+delete at 0    -> 6 shifts
+after delete                  : 7 99 31 5 19 24
+search 5       -> index 3 (0 shifts)
+search 100     -> index -1
+reverse        -> 3 swaps
+after reverse                 : 24 19 5 31 99 7

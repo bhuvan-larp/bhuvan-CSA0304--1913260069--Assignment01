@@ -1,0 +1,9 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task09/task09.c common/mess.c -o build/t09
+$ ./build/t09
+File                       Read  Rejected Struct bytes Parallel bytes
+inputs/mess_10.txt           10         0          440            120
+inputs/mess_1000.txt       1000         0        44000          12000
+inputs/mess_10000.txt     10000         0       440000         120000
+
+Bytes per record: struct 44, parallel (id, qty, rate) 12
+Note: the parallel layout does not store name or meal.

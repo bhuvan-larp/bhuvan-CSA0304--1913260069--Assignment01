@@ -1,0 +1,8 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task10/task10.c -o build/t10
+$ ./build/t10
+Random input, mean of 5 runs
+      n     Insertion (ms)     Selection (ms)
+   5000               2.06               5.65
+  10000               8.55              21.64
+  20000              32.02              85.13
+  40000             127.29             333.95

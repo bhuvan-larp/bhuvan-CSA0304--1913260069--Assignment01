@@ -1,0 +1,31 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task09/task09.c -o build/t09
+$ ./build/t09
+Measured comparisons, with theory in brackets.
+
+n = 10
+Algorithm                          Best                    Average                  Worst
+linear search               1 [      1]            5.5 [      5.5]           10 [     10]
+binary search               1 [      1]            2.9 [        3]            4 [      4]
+insertion sort              9 [      9]           30.6 [       25]           45 [     45]
+selection sort             45 [     45]           45.0 [       45]           45 [     45]
+
+n = 100
+Algorithm                          Best                    Average                  Worst
+linear search               1 [      1]           50.5 [     50.5]          100 [    100]
+binary search               1 [      1]            5.8 [        6]            7 [      7]
+insertion sort             99 [     99]         2521.4 [     2500]         4950 [   4950]
+selection sort           4950 [   4950]         4950.0 [     4950]         4950 [   4950]
+
+n = 1000
+Algorithm                          Best                    Average                  Worst
+linear search               1 [      1]          500.5 [    500.5]         1000 [   1000]
+binary search               1 [      1]            9.0 [        9]           10 [     10]
+insertion sort            999 [    999]       253107.4 [   250000]       499500 [ 499500]
+selection sort         499500 [ 499500]       499500.0 [   499500]       499500 [ 499500]
+
+n = 10000
+Algorithm                          Best                    Average                  Worst
+linear search               1 [      1]         5000.5 [   5000.5]        10000 [  10000]
+binary search               1 [      1]           12.4 [       13]           14 [     14]
+insertion sort           9999 [   9999]     24994315.6 [ 25000000]     49995000 [49995000]
+selection sort       49995000 [49995000]     49995000.0 [ 49995000]     49995000 [49995000]

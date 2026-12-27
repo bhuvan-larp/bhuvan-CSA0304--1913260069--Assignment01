@@ -1,0 +1,6 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task02/task02.c -o build/t02
+$ ./build/t02
+     n      (a) n      (b) n^2       (c) i*=2     (d) triangular
+    10         10          100              4                 45
+   100        100        10000              7               4950
+  1000       1000      1000000             10             499500

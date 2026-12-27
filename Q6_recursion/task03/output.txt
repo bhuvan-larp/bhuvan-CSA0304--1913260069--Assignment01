@@ -1,0 +1,10 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task03/task03.c -o build/t03
+$ ./build/t03
+  move disk 1: A -> C
+  move disk 2: A -> B
+  move disk 1: C -> B
+  move disk 3: A -> C
+  move disk 1: B -> A
+  move disk 2: B -> C
+  move disk 1: A -> C
+Total moves for 3 disks: 7

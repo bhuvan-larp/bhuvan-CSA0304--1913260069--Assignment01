@@ -1,0 +1,13 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task11/task11.c common/queue_array.c common/queue_list.c -o build/t11a
+$ ./build/t11a
+Implementation: circular array, mean of 5 runs
+     Pairs    Mean (ms)    ns per pair
+    100000        0.356           3.56
+   1000000        3.511           3.51
+
+$ gcc -std=c99 -Wall -Wextra -O2 -DUSE_LIST -Icommon task11/task11.c common/queue_array.c common/queue_list.c -o build/t11l
+$ ./build/t11l
+Implementation: linked list, mean of 5 runs
+     Pairs    Mean (ms)    ns per pair
+    100000        1.255          12.55
+   1000000       12.365          12.36

@@ -1,0 +1,48 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -DCAPACITY=5 -Icommon task10/task10.c common/queue_array.c common/queue_list.c -o build/t10a5
+$ ./build/t10a5
+== circular array, capacity 5 ==
+Dequeue on empty : Q_EMPTY
+Enqueue on full  : Q_FULL
+After 5 dequeues : size=0
+Wrap-around refill, order: 100 101 102 103 104
+After 15 rotations: size=1, last dequeued=15
+$ gcc -std=c99 -Wall -Wextra -O2 -DUSE_LIST -DCAPACITY=5 -Icommon task10/task10.c common/queue_array.c common/queue_list.c -o build/t10l5
+$ ./build/t10l5
+== linked list, capacity 5 ==
+Dequeue on empty : Q_EMPTY
+Enqueue on full  : Q_FULL
+After 5 dequeues : size=0
+Wrap-around refill, order: 100 101 102 103 104
+After 15 rotations: size=1, last dequeued=15
+$ gcc -std=c99 -Wall -Wextra -O2 -DCAPACITY=1 -Icommon task10/task10.c common/queue_array.c common/queue_list.c -o build/t10a1
+$ ./build/t10a1
+== circular array, capacity 1 ==
+Dequeue on empty : Q_EMPTY
+Enqueue on full  : Q_FULL
+After 1 dequeues : size=0
+Wrap-around refill, order: 100
+Capacity 1: queue alternates between empty and full.
+$ gcc -std=c99 -Wall -Wextra -O2 -DUSE_LIST -DCAPACITY=1 -Icommon task10/task10.c common/queue_array.c common/queue_list.c -o build/t10l1
+$ ./build/t10l1
+== linked list, capacity 1 ==
+Dequeue on empty : Q_EMPTY
+Enqueue on full  : Q_FULL
+After 1 dequeues : size=0
+Wrap-around refill, order: 100
+Capacity 1: queue alternates between empty and full.
+$ gcc -std=c99 -Wall -Wextra -O2 -DCAPACITY=2 -Icommon task10/task10.c common/queue_array.c common/queue_list.c -o build/t10a2
+$ ./build/t10a2
+== circular array, capacity 2 ==
+Dequeue on empty : Q_EMPTY
+Enqueue on full  : Q_FULL
+After 2 dequeues : size=0
+Wrap-around refill, order: 100 101
+After 6 rotations: size=1, last dequeued=6
+$ gcc -std=c99 -Wall -Wextra -O2 -DUSE_LIST -DCAPACITY=2 -Icommon task10/task10.c common/queue_array.c common/queue_list.c -o build/t10l2
+$ ./build/t10l2
+== linked list, capacity 2 ==
+Dequeue on empty : Q_EMPTY
+Enqueue on full  : Q_FULL
+After 2 dequeues : size=0
+Wrap-around refill, order: 100 101
+After 6 rotations: size=1, last dequeued=6

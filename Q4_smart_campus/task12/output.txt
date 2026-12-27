@@ -1,0 +1,9 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task12/task12.c -o build/t12
+$ ./build/t12
+V = 100, E = 300 (undirected)
+sizeof(int) = 4, sizeof(pointer) = 8, sizeof(Adj) = 16
+
+Structure          Formula                         Bytes
+Matrix (int)       V*V*sizeof(int)                 40000
+Matrix (char)      V*V*1 (computed)                10000
+Adjacency list     V*ptr + 2E*sizeof(Adj)          10400

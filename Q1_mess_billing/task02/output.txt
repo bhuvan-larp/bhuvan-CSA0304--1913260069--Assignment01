@@ -1,0 +1,25 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task02/task02.c common/mess.c -o build/t02
+$ ./build/t02
+--- Raw records (data) ---
+ID     Name             Meal  Qty     Rate
+101    Arun             B       2    25.00
+102    Bala             L       1    60.00
+103    Charan           D       1    55.00
+101    Arun             L       1    60.00
+104    Divya            B       1    25.00
+102    Bala             D       2    55.00
+105    Esha             L       1    60.00
+103    Charan           B       3    25.00
+101    Arun             D       1    55.00
+104    Divya            L       2    60.00
+105    Esha             D       1    55.00
+102    Bala             B       1    25.00
+
+--- Bills (information) ---
+ID     Name                  Total
+101    Arun                 165.00
+102    Bala                 195.00
+103    Charan               130.00
+104    Divya                145.00
+105    Esha                 115.00
+Highest bill: Bala (ID 102), Rs 195.00

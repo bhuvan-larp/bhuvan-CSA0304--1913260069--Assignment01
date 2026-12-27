@@ -1,0 +1,8 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task11/task11.c common/mess.c -o build/t11
+$ ./build/t11
+Mean of 10 runs, 200 distinct students
+ Records      Struct (ms)      Parallel (ms)    Ratio
+    1000            0.038              0.040     0.95
+   10000            0.388              0.378     1.03
+  100000            4.115              3.950     1.04
+Ratio = struct time / parallel time

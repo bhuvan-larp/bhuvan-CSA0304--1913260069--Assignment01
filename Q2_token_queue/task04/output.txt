@@ -1,0 +1,29 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task04/task04.c common/queue_array.c common/queue_list.c -o build/t04a
+$ ./build/t04a
+Implementation: circular array, capacity 5
+ENQ 101  -> ok        | front=0  rear=0  size=1
+ENQ 102  -> ok        | front=0  rear=1  size=2
+ENQ 103  -> ok        | front=0  rear=2  size=3
+ENQ 104  -> ok        | front=0  rear=3  size=4
+ENQ 105  -> ok        | front=0  rear=4  size=5
+ENQ 106  -> FULL      | front=0  rear=4  size=5
+DEQ      -> got 101   | front=1  rear=4  size=4
+DEQ      -> got 102   | front=2  rear=4  size=3
+ENQ 106  -> ok        | front=2  rear=0  size=4
+ENQ 107  -> ok        | front=2  rear=1  size=5
+DEQ      -> got 103   | front=3  rear=1  size=4
+
+$ gcc -std=c99 -Wall -Wextra -O2 -DUSE_LIST -Icommon task04/task04.c common/queue_array.c common/queue_list.c -o build/t04l
+$ ./build/t04l
+Implementation: linked list, capacity 5
+ENQ 101  -> ok        | front=-  rear=-  size=1
+ENQ 102  -> ok        | front=-  rear=-  size=2
+ENQ 103  -> ok        | front=-  rear=-  size=3
+ENQ 104  -> ok        | front=-  rear=-  size=4
+ENQ 105  -> ok        | front=-  rear=-  size=5
+ENQ 106  -> FULL      | front=-  rear=-  size=5
+DEQ      -> got 101   | front=-  rear=-  size=4
+DEQ      -> got 102   | front=-  rear=-  size=3
+ENQ 106  -> ok        | front=-  rear=-  size=4
+ENQ 107  -> ok        | front=-  rear=-  size=5
+DEQ      -> got 103   | front=-  rear=-  size=4

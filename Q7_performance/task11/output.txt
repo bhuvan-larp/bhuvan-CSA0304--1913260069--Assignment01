@@ -1,0 +1,23 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task11/task11.c -o build/t11
+$ ./build/t11
+
+Linear search, absent key (expected T(2n)/T(n): about 2)
+        n        T(n) (us) T(2n)/T(n)
+   100000          30.3424          -
+   200000          58.5872       1.93
+   400000         130.8338       2.23
+   800000         329.4755       2.52
+
+Binary search, absent keys (expected T(2n)/T(n): about 1)
+        n        T(n) (us) T(2n)/T(n)
+   100000           0.0991          -
+   200000           0.1040       1.05
+   400000           0.1179       1.13
+   800000           0.1503       1.27
+
+Insertion sort, random input (expected T(2n)/T(n): about 4)
+        n        T(n) (us) T(2n)/T(n)
+     2000         327.2114          -
+     4000        1211.0394       3.70
+     8000        4853.6452       4.01
+    16000       18744.7143       3.86

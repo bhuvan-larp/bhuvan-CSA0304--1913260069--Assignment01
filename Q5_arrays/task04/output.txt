@@ -1,0 +1,19 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task04/task04.c -o build/t04
+$ ./build/t04
+Triplet form (100 x 100, 6 non-zeros)
+  row col val
+    3   7   2
+   10  10   5
+   42  88   1
+   57   3   4
+   57  90   2
+   99  99   3
+Transpose (100 x 100, 6 non-zeros)
+  row col val
+    3  57   4
+    7   3   2
+   10  10   5
+   88  42   1
+   90  57   2
+   99  99   3
+Triplet -> full matrix equals the original: yes

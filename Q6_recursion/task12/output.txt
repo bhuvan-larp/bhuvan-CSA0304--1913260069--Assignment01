@@ -1,0 +1,13 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task12/task12.c -o build/t12
+$ ./build/t12
+fact(0)       = 1
+fact(1)       = 1
+fact(20)      = 2432902008176640000
+fact(21)      -> rejected (overflows 64 bits)
+gcd(0, 0)     = 0
+gcd(0, 5)     = 5
+power(2, 0)   = 1
+power(2, -3)  = 0.125
+power(0, -1)  -> rejected (undefined)
+absent key 5  -> -1
+empty array   -> -1

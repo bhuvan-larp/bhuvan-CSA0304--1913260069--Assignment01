@@ -1,0 +1,6 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task11/task11.c -o build/t11
+$ ./build/t11
+Traversal (sum of all elements), mean of 10 runs
+ Elements   Array (ms)    List (ms) List/Array
+   100000        0.042        0.226       5.37
+  1000000        0.403        4.314      10.69

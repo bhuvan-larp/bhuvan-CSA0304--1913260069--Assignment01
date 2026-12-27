@@ -1,0 +1,10 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task12/task12.c -o build/t12
+$ ./build/t12
+Member order                         sizeof  padding
+id, name, meal, qty, rate (ours)         44        1
+name, id, meal, qty, rate                48        5
+meal, id, name, qty, rate                48        5
+id, qty, rate, name, meal                44        1
+
+Least padding (tie): original order and id, qty, rate, name, meal
+Both are 44 bytes with 1 padding byte.

@@ -1,0 +1,52 @@
+$ gcc -std=c99 -Wall -Wextra -O0 -Icommon task11/task11.c -o build/t11O0
+$ ./build/t11O0 plain 10000
+sum(1..10000) = 50005000
+$ ./build/t11O0 plain 100000
+sum(1..100000) = 5000050000
+$ ./build/t11O0 plain 500000
+CRASH (exit -11)
+$ ./build/t11O0 plain 1000000
+CRASH (exit -11)
+$ ./build/t11O0 tail 10000
+sum(1..10000) = 50005000
+$ ./build/t11O0 tail 100000
+sum(1..100000) = 5000050000
+$ ./build/t11O0 tail 500000
+CRASH (exit -11)
+$ ./build/t11O0 tail 1000000
+CRASH (exit -11)
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task11/task11.c -o build/t11O2
+$ ./build/t11O2 plain 10000
+sum(1..10000) = 50005000
+$ ./build/t11O2 plain 100000
+sum(1..100000) = 5000050000
+$ ./build/t11O2 plain 500000
+sum(1..500000) = 125000250000
+$ ./build/t11O2 plain 1000000
+sum(1..1000000) = 500000500000
+$ ./build/t11O2 tail 10000
+sum(1..10000) = 50005000
+$ ./build/t11O2 tail 100000
+sum(1..100000) = 5000050000
+$ ./build/t11O2 tail 500000
+sum(1..500000) = 125000250000
+$ ./build/t11O2 tail 1000000
+sum(1..1000000) = 500000500000
+
+Flags  Function          n  Result
+-O0    plain         10000  ok
+-O0    plain        100000  ok
+-O0    plain        500000  CRASH (exit -11)
+-O0    plain       1000000  CRASH (exit -11)
+-O0    tail          10000  ok
+-O0    tail         100000  ok
+-O0    tail         500000  CRASH (exit -11)
+-O0    tail        1000000  CRASH (exit -11)
+-O2    plain         10000  ok
+-O2    plain        100000  ok
+-O2    plain        500000  ok
+-O2    plain       1000000  ok
+-O2    tail          10000  ok
+-O2    tail         100000  ok
+-O2    tail         500000  ok
+-O2    tail        1000000  ok

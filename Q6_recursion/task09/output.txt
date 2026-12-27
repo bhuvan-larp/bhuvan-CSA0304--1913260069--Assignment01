@@ -1,0 +1,8 @@
+$ gcc -std=c99 -Wall -Wextra -O2 -Icommon task09/task09.c -o build/t09
+$ ./build/t09
+  n   plain calls     2F(n+1)-1     memo    iter     plain us     memo us     iter us
+ 10           177           177       19      10         0.10       0.026       0.005
+ 20         21891         21891       39      20        12.16       0.044       0.009
+ 30       2692537       2692537       59      30      1536.79       0.065       0.013
+ 35      29860703      29860703       69      35     16738.00       0.071       0.018
+Theory: plain 2F(n+1)-1 = O(phi^n), memo 2n-1 = O(n), loop n = O(n)
